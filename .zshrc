@@ -14,11 +14,8 @@ source $ZPLUGINDIR/zsh_unplugged/zsh_unplugged.zsh
 plugins=(
   "sindresorhus/pure"
   "zsh-users/zsh-completions"
-  "mattmc3/ez-compinit"
-  "Aloxaf/fzf-tab"
+  "marlonrichert/zsh-autocomplete"
   "zsh-users/zsh-autosuggestions"
-  "zdharma-continuum/fast-syntax-highlighting"
-  "zsh-users/zsh-history-substring-search"
 )
 plugin-load $plugins
 
@@ -39,9 +36,6 @@ setopt hist_verify            # show command with history expansion to user befo
 setopt inc_append_history     # add commands to HISTFILE in order of execution
 
 # Key bindings
-# zsh-users/zsh-history-substring-search
-bindkey "$terminfo[kcuu1]" history-substring-search-up
-bindkey "$terminfo[kcud1]" history-substring-search-down
 # zsh-users/zsh-autosuggestions
 bindkey '^ ' autosuggest-accept # Ctrl + Space to accept suggestion
 # ctrl+arrows
