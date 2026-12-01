@@ -25,7 +25,7 @@ zstyle :prompt:pure:environment:node_version show yes
 zstyle :prompt:pure:git:dirty detailed yes
 
 # History configuration
-[ -z "$HISTFILE" ] && HISTFILE="$HOME/.zsh_history"
+HISTFILE="$ZDOTDIR/.zsh_history"
 HISTSIZE=12000
 SAVEHIST=10000
 setopt extended_history       # record timestamp of command in HISTFILE
